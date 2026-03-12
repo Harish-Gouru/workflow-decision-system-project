@@ -1,0 +1,6 @@
+{
+  "salary_min": 20000,
+  "credit_score_min": 600,
+  "approval_credit_score": 700,
+  "max_auto_amount": 100000
+}

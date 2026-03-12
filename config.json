@@ -1,0 +1,7 @@
+{
+  "workflow_name": "Application Approval",
+  "rules": [
+    {"name": "AgeCheck", "field": "age", "min": 18},
+    {"name": "CreditCheck", "field": "credit_score", "min": 600}
+  ]
+}
