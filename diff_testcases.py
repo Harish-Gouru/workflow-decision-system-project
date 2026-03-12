@@ -1,4 +1,4 @@
-# Test scenarios in postman (status = APPROVED , REJECTED , MANUAL REVIEW , DUPLICATE REQUEST)
+# Test scenarios in postman (status = APPROVED , REJECTED , MANUAL REVIEW , DUPLICATE REQUEST   )
 
 {
  "id": "REQ101",
